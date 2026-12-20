@@ -1,1 +1,1 @@
-{"run":"50676995933","url":"https://per-donna-showcase-wife.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":1866,"ts":1797800975,"status":"running","err":"ValueError: Peer id invalid: -1004477855734","next":"","next_ts":0}
+{"run":"50676995933","url":"https://per-donna-showcase-wife.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":2169,"ts":1797801278,"status":"running","err":"ValueError: Peer id invalid: -1004406622667","next":"","next_ts":0}
